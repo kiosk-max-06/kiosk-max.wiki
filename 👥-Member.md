@@ -1,6 +1,9 @@
 <table>
   <colgroup>
-    <col colspan="6" width="768"/>
+    <col width="126"/>
+    <col width="50"/>
+    <col width="50"/>
+    <col width="560"/>
   </colgroup>
   <thead>
   </thead>
