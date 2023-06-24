@@ -1,6 +1,6 @@
 <table>
   <colgroup>
-    <col width="100"/>
+    <col width="150"/>
     <col width="50"/>
     <col width="50"/>
     <col width="400"/>
