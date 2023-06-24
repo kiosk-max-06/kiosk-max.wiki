@@ -1,11 +1,5 @@
 <table>
   <thead>
-    <tr>
-      <th>멤버</th>
-      <th>닉네임</th>
-      <th></th>
-      <th>내용</th>
-    </tr>
   </thead>
   <tbody>
     <tr>
@@ -141,7 +135,5 @@
       <td></td>
     </tr>
   </tbody>
-  <tfoot>
-    <code>6조</code>
-  </tfoot>
+  <tfoot></tfoot>
 </table>
