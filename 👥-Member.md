@@ -1,7 +1,7 @@
 <table>
   <thead>
     <tr>
-      <th>이미지</th>
+      <th>member</th>
       <th>닉네임</th>
       <th></th>
       <th>내용</th>
