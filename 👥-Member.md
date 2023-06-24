@@ -1,9 +1,9 @@
 <table>
   <colgroup>
-    <col width="131"/>
+    <col width="128"/>
     <col width="50"/>
     <col width="50"/>
-    <col width="555"/>
+    <col width="558"/>
   </colgroup>
   <thead>
   </thead>
