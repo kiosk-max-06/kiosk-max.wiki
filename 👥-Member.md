@@ -3,7 +3,7 @@
     <col />
     <col />
     <col />
-    <col width="300"/>
+    <col width="450"/>
   </colgroup>
   <thead>
   </thead>
