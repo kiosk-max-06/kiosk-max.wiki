@@ -10,10 +10,10 @@
   <tbody>
     <tr>
       <td rowspan="4">
-        <img src="https://avatars.githubusercontent.com/u/75569293?v=4" width=100 height=100 alt="June"/>
+        <img src="https://avatars.githubusercontent.com/u/75569293?v=4" width=100 height=100 alt="June(BE)"/>
       </td>
       <td rowspan="4">
-        <code><a href="https://github.com/JJONSOO"><strong>June</strong></a></code>
+        <code><a href="https://github.com/JJONSOO"><strong>June(BE)</strong></a></code>
       </td>
       <th>특기</th>
       <td>fdsafdsafd</td>
