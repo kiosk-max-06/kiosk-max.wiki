@@ -142,6 +142,6 @@
     </tr>
   </tbody>
   <tfoot>
-    6조
+    <code>6조</code>
   </tfoot>
 </table>
