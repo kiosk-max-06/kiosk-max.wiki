@@ -18,7 +18,7 @@
       <th>특기</th>
       <td>fdsafdsafd</td>
     </tr>
-    <tr textAline="center">
+    <tr>
       <th>장점</th>
       <td></td>
     </tr>
@@ -142,5 +142,6 @@
     </tr>
   </tbody>
   <tfoot>
+    6조
   </tfoot>
 </table>
