@@ -1,4 +1,11 @@
 <table>
+  <colgroup>
+    <col />
+    <col />
+    <col />
+    <col />
+    <col width="300"/>
+  </colgroup>
   <thead>
   </thead>
   <tbody>
