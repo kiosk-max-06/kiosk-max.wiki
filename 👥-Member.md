@@ -79,7 +79,9 @@
       <th>소개</th>
     </tr>
     <tr>
-      <td rowspan="3"></td>
+      <td rowspan="3">
+        히히
+      </td>
     </tr>
     <tr></tr>
     <tr></tr>
@@ -94,7 +96,6 @@
     </tr>
     <tr>
       <td rowspan="3">
-        <input type="radio" />
       </td>
     </tr>
     <tr></tr>
