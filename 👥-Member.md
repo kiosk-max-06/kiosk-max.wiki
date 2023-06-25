@@ -1,3 +1,6 @@
+<p>
+  함께하는 그룹원들 입니다.
+</p>
 <table>
   <colgroup>
     <col />
