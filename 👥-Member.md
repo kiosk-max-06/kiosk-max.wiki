@@ -101,7 +101,3 @@
     <tr></tr>
   </tbody>
 </table>
-
-<input type="radio" />
-<input type="checkbox" />
-<input type="text" />
