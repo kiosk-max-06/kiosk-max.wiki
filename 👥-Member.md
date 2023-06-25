@@ -93,7 +93,9 @@
       <th>소개</th>
     </tr>
     <tr>
-      <td rowspan="3"></td>
+      <td rowspan="3">
+        <input type="text">
+      </td>
     </tr>
     <tr></tr>
     <tr></tr>
