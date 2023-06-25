@@ -94,7 +94,7 @@
     </tr>
     <tr>
       <td rowspan="3">
-        <input type="text">
+        <input type="checkbox" />
       </td>
     </tr>
     <tr></tr>
