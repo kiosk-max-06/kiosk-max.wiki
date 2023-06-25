@@ -1,57 +1,42 @@
 <table>
   <colgroup>
-    <col width="126"/>
-    <col width="50"/>
-    <col width="50"/>
-    <col width="560"/>
+    <col />
+    <col />
+    <col />
+    <col width="450"/>
   </colgroup>
-  <thead>
-  </thead>
   <tbody>
     <tr>
-      <td rowspan="4">
-        <img src="https://avatars.githubusercontent.com/u/75569293?v=4" width=100 height=100 alt="June(BE)"/>
+      <td rowspan="16">
+        ⚙️ 백엔드
       </td>
       <td rowspan="4">
-        <code><a href="https://github.com/JJONSOO"><strong>June(BE)</strong></a></code>
+        <img src="https://avatars.githubusercontent.com/u/75569293?v=4" width=100 height=100 alt="June"/>
       </td>
-      <th>특기</th>
-      <td>fdsafdsafd</td>
+      <td rowspan="4">
+        <code><a href="https://github.com/JJONSOO"><strong>June</strong></a></code>
+      </td>
+      <th>소개</th>
     </tr>
     <tr>
-      <th>장점</th>
-      <td></td>
+      <td rowspan="3"></td>
     </tr>
-    <tr>
-      <th>단점</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info4</th>
-      <td></td>
-    </tr>
+    <tr></tr>
+    <tr></tr>
     <tr>
       <td rowspan="4">
         <img src="https://avatars.githubusercontent.com/u/87856793?v=4" width=100 height=100 alt="길사"/>
       </td>
       <td rowspan="4">
-        <code><a href="https://github.com/Sumin-Kim-dev"><strong>길사(BE)</strong></a></code>
+        <code><a href="https://github.com/Sumin-Kim-dev"><strong>길사</strong></a></code>
       </td>
-      <th>info1</th>
-      <td></td>
+      <th>소개</th>
     </tr>
     <tr>
-      <th>info2</th>
-      <td></td>
+      <td rowspan="3"></td>
     </tr>
-    <tr>
-      <th>info3</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info4</th>
-      <td></td>
-    </tr>
+    <tr></tr>
+    <tr></tr>
     <tr>
       <td rowspan="4">
         <img src="https://avatars.githubusercontent.com/u/97204689?v=4" width=100 height=100 alt="지안"/>
@@ -59,43 +44,13 @@
       <td rowspan="4">
         <code><a href="https://github.com/sudago"><strong>Jian(BE)</strong></a></code>
       </td>
-      <th>info2</th>
-      <td></td>
+      <th>소개</th>
     </tr>
     <tr>
-      <th>info2</th>
-      <td></td>
+      <td rowspan="3"></td>
     </tr>
-    <tr>
-      <th>info3</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info4</th>
-      <td></td>
-    </tr>
-    <tr>
-      <td rowspan="4">
-        <img src="https://avatars.githubusercontent.com/u/54755633?v=4" width=100 height=100 alt="Geppetto"/>
-      </td>
-      <td rowspan="4">
-        <code><a href="https://github.com/saejinpark"><strong>Geppetto(FE)</strong></a></code>
-      </td>
-      <th>info1</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info2</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info3</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info4</th>
-      <td></td>
-    </tr>
+    <tr></tr>
+    <tr></tr>
     <tr>
       <td rowspan="4">
         <img src="https://avatars.githubusercontent.com/u/104147789?s=64&v=4" width=100 height=100 alt="파이"/>
@@ -103,21 +58,28 @@
       <td rowspan="4">
         <code><a href="https://github.com/pie2457"><strong>파이(BE)</strong></a></code>
       </td>
-      <th>info1</th>
-      <td></td>
+      <th>소개</th>
     </tr>
     <tr>
-      <th>info2</th>
-      <td></td>
+      <td rowspan="3"></td>
+    </tr>
+    <tr></tr>
+    <tr></tr>
+    <tr>
+      <th rowspan="8">👀 프론트엔드</th>
+      <td rowspan="4">
+        <img src="https://avatars.githubusercontent.com/u/54755633?v=4" width=100 height=100 alt="Geppetto"/>
+      </td>
+      <td rowspan="4">
+        <code><a href="https://github.com/saejinpark"><strong>Geppetto(FE)</strong></a></code>
+      </td>
+      <th>소개</th>
     </tr>
     <tr>
-      <th>info3</th>
-      <td></td>
+      <td rowspan="3"></td>
     </tr>
-    <tr>
-      <th>info4</th>
-      <td></td>
-    </tr>
+    <tr></tr>
+    <tr></tr>
     <tr>
       <td rowspan="4">
         <img src="https://avatars.githubusercontent.com/u/79886384?v=4" width=100 height=100 alt="Kakamotobi"/>
@@ -125,21 +87,12 @@
       <td rowspan="4">
         <code><a href="https://github.com/Kakamotobi"><strong>Kakamotobi(FE)</strong></a></code>
       </td>
-      <th>info1</th>
-      <td></td>
+      <th>소개</th>
     </tr>
     <tr>
-      <th>info2</th>
-      <td></td>
+      <td rowspan="3"></td>
     </tr>
-    <tr>
-      <th>info3</th>
-      <td></td>
-    </tr>
-    <tr>
-      <th>info4</th>
-      <td></td>
-    </tr>
+    <tr></tr>
+    <tr></tr>
   </tbody>
-  <tfoot></tfoot>
 </table>
