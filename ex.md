@@ -91,7 +91,7 @@
   </dl>
 </details>
 
-### Collaboration
+## 🤝🏼 Collaboration
 
 ### Branch Convention
 
@@ -127,7 +127,3 @@ Ex: `#1 feat: add new feature`
 ### 주간회고
 
 `시간`: (금) 15:00 ~ 15:30
-
-#### 주제
-
-클래스 별 진행사항
