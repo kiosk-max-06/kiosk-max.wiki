@@ -12,7 +12,7 @@
 # ⚒️ Infra
 - [프로젝트 구조](https://github.com/kiosk-max-06/kiosk-max/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
-# 🗓 데일리 스크럼
+# 🗓 Daily Scrum
 ## 1주차
 [⚡️ 6월 21일 스크럼](https://github.com/kiosk-max-06/kiosk-max/wiki/%E2%9A%A1%EF%B8%8F-6%EC%9B%94-21%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
 [⚡️ 6월 22일 스크럼](https://github.com/kiosk-max-06/kiosk-max/wiki/%E2%9A%A1%EF%B8%8F-6%EC%9B%94-22%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
