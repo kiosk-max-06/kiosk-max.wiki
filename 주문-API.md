@@ -10,19 +10,14 @@
 {
     "menus" : [
 	{
-            "name" : "아메리카노",
-            "count" : 1 ,
-            "options" : ["Small", "Ice"]
+            "name" : "String",
+            "count" : "Int",
+            "options" : [] // 옵션 목록 ice, hot 중 하나와 large, small 중 하나
 	},
-        {
-            "name" : "카페라떼",
-            "count" : 1 ,
-            "options" : ["Large", "Hot"]
-	}
     ],
-            "paymentType" : "Card",
-            "receivedAmount": 8000,
-	    "totalAmount": 8000
+            "paymentType" : "String", // card, cash 중 하나
+            "receivedAmount": "Int",
+	    "totalAmount": "Int"
 }
 ```
 
