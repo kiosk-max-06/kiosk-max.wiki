@@ -1,10 +1,10 @@
-# 주문 저장 및 영수증 출력(POST /order)
+## 주문 저장 및 영수증 출력(POST /order)
 
-## 기능
+### 기능
 
 - 주문을 저장하고 영수증을 반환합니다
 
-### Request body
+#### Request body
 
 ```json
 {
@@ -21,7 +21,7 @@
 }
 ```
 
-### Response body
+#### Response body
 
 ```json
 {
