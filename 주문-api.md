@@ -13,7 +13,7 @@
             "name" : "String",
             "count" : "Int",
             "options" : [] // 옵션 목록 ice, hot 중 하나와 large, small 중 하나
-	},
+	}, // 주문한 메뉴마다 반복
     ],
             "paymentType" : "String", // card, cash 중 하나
             "receivedAmount": "Int",
