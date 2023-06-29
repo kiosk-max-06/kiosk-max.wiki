@@ -4,7 +4,7 @@
 
 - 주문을 저장하고 영수증을 반환합니다
 
-### request body
+### Request body
 
 ```json
 {
@@ -21,7 +21,7 @@
 }
 ```
 
-### response body
+### Response body
 
 ```json
 {
