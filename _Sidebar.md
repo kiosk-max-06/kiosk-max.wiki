@@ -16,7 +16,7 @@
 - [DDL](https://github.com/kiosk-max-06/kiosk-max/wiki/DDL)
 
 # Infra
-- 프로젝트 인프라 개요
+- [프로젝트 구조](https://github.com/kiosk-max-06/kiosk-max/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
 # 데일리 스크럼 ⚡️
 ## 1주차
