@@ -35,8 +35,8 @@
 	{
 	    "name": "String",
 	    "count": "Int",
-	    "Options": []
-	},...
+	    "Options": [] // 각 메뉴별 옵션
+	}, // 주문한 메뉴마다 반복
     ]
     "paymentType": "String",
     "paymentAmount": "Int",
