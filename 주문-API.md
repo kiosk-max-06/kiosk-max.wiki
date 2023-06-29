@@ -30,17 +30,17 @@
 
 ```json
 {
-    "orderId": Int,
+    "orderId": "Int",
     "menuList": [
 	{
-	    name: String,
-	    count: Int,
-	    Options: []
+	    "name": "String",
+	    "count": "Int",
+	    "Options": []
 	},...
     ]
-    paymentType: String,
-    paymentAmount: Int,
-    totalAmount: Int,
-    change: Int
+    "paymentType": "String",
+    "paymentAmount": "Int",
+    "totalAmount": "Int",
+    "change": "Int"
 }
 ```
