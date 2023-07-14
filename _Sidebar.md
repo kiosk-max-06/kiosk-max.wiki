@@ -1,5 +1,5 @@
 # 🎬 기능 데모
-- [기능 데모]()
+- [기능 데모](https://github.com/kiosk-max-06/kiosk-max/wiki/%EA%B8%B0%EB%8A%A5%EB%8D%B0%EB%AA%A8)
 
 # 🖥 API DOCS/API 스펙
 - [메뉴화면 API (home)](https://github.com/kiosk-max-06/kiosk-max/wiki/%EB%A9%94%EB%89%B4%ED%99%94%EB%A9%B4-api)
